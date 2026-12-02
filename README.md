@@ -31,9 +31,10 @@ I build data platforms for embodied AI and work on AI infrastructure. My work sp
 
 | Area | Tools |
 | --- | --- |
-| Coding agents | Codex · Claude Code · MCP |
+| Coding agents | Codex · Claude Code · Antigravity |
 | Agent workspaces | [T3 Code](https://t3.codes/) · [Orca](https://orca.dev/) |
 | Terminal | [Ghostty](https://ghostty.org/) · Herdr · Neovim · Linux · Git |
-| Systems | Go · Rust · Python · Kubernetes · Docker |
+| Systems | Go · Rust · Python · C++ · Kubernetes · Docker |
+| Personal tools | Grok Bot · Muse · ChatGPT Dots · OpenClaw |
 
 [AlphaWink](https://alphawink.com/) · [hi@alphawink.com](mailto:hi@alphawink.com)
